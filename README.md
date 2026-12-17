@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Emir Genjac</strong><br>
-  Visoko · Java, Spring, React<br>
+  Visoko · Spring, React, PostgreSQL<br>
   <a href="https://emirgenjac.com">emirgenjac.com</a>
 </p>
 
