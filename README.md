@@ -1,12 +1,35 @@
-# Emir Genjac
+<p align="center">
+  <strong>Emir Genjac</strong><br>
+  Visoko · Java, Spring, React<br>
+  <a href="https://emirgenjac.com">emirgenjac.com</a>
+</p>
 
-Backend and full-stack developer in Visoko. I build Java/Spring services and React apps, and I care about what the code does at runtime: auth, data, and failure cases.
+> Software Engineer with a love for creating, and a dedication to always keep learning. Open to internships.
 
-**Live:** [emirgenjac.com](https://emirgenjac.com)
+### [Heronn](https://github.com/emirgenjac/Heronn.ai)
 
-## Selected work
+A policy daemon on `127.0.0.1` for Cursor and Claude Code. Each shell command hits it before it runs. A blacklist holds `git push --force` and `rm -rf` for a click. A saved allow lets a command class through. Everything else waits. Fail-closed.
 
-- [Heronn](https://github.com/emirgenjac/Heronn.ai) — local policy daemon for Cursor and Claude Code. Fail-closed, localhost only.
-- [portfolio-blog](https://github.com/emirgenjac/portfolio-blog) — Spring Boot and React portfolio with JWT, CI, and a real deploy.
-- [flyrank-widget-platform](https://github.com/emirgenjac/flyrank-widget-platform) — internship capstone: embeddable widget, spam filtering, Postgres.
-- [eSekretar](https://github.com/emirgenjac/eSekretar) — desktop student records for Studentski centar Zenica (JavaFX, MySQL).
+`TypeScript` · localhost only
+
+### [emirgenjac.com](https://github.com/emirgenjac/portfolio-blog)
+
+Portfolio and blog. Anyone can read a post. Only I can write one. JWT sits in an HttpOnly cookie, the API is Spring Boot, the site is React, and the repo keeps a journal of the mistakes from the first homepage on.
+
+`Spring Boot` · `React` · [live](https://emirgenjac.com)
+
+### [Widget platform](https://github.com/emirgenjac/flyrank-widget-platform)
+
+One `script` tag, pasted into someone else's site, posting into an API that does not trust the browser. Validation, spam filtering, location on the lead, Postgres underneath. Capstone from the FlyRank internship.
+
+`Node` · `Postgres`
+
+### [eSekretar](https://github.com/emirgenjac/eSekretar)
+
+Desktop records for Studentski centar Zenica. JavaFX on the desk, MySQL in Docker beside it.
+
+`JavaFX` · `MySQL`
+
+---
+
+Older coursework is in the other repositories. These four are the ones I still open.
